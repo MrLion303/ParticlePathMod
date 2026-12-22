@@ -26,6 +26,7 @@ jobs:
       - name: Upload Forge JAR
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ParticlePathMod-Forge-1.20.1
           path: build/libs/*.jar
           if-no-files-found: error
@@ -51,6 +52,7 @@ jobs:
       - name: Upload Fabric JAR
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ParticlePathMod-Fabric-1.20.1
           path: fabric/build/libs/*.jar
           if-no-files-found: error
@@ -76,6 +78,7 @@ jobs:
       - name: Upload Paper JAR
         uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: ParticlePathPlugin-Paper-1.20.1
           path: paper/build/libs/*.jar
           if-no-files-found: error
